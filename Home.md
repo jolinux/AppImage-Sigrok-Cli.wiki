@@ -189,6 +189,18 @@ $GPGSV,3,2,12,13,12,160,10,15,33,187,17,17,40,062,27,19,48,091,31*7D
 
 ^C
 
+***
+und wenn man den Binärdecoder auch richtig aufruft sieht es dann so aus
+
+`./sigrok-cli-x86_64.AppImage --driver saleae-logic16 --config samplerate=5M --samples 1000000 --channels 0=TX --triggers TX=r --protocol-decoders uart:baudrate=9600:num_data_bits=8:parity_type=none:parity_check=no -B uart=rx`
+
+`�131216.00,A,5225.38339,N,01029.34998,E,0.201,,200318,,,A*7A`
+
+`$GPVTG,,T,,M,0.201,N,0.373,K,A*27`
+
+`$GPGGA,131216.00,5225.38339,N,01029.34998,E,1,04,4.41,67.7,M,45.5,M,,*6A`
+
+`$GPGSA,A,3,12,2 `
 
 
 
